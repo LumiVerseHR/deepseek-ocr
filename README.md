@@ -246,7 +246,7 @@ pip install -r DeepSeek-OCR/requirements.txt
 ## Web Application
 
 Looking for a web interface? Check out the companion project:
-- **[OCR Web App](../ocr-app/)** - Full-stack web application with Docker, real-time progress, and REST API
+- **[DeepSeek-OCR Web App](https://github.com/LumiVerseHR/deepseek-ocr-app)** - Full-stack web application with Docker, real-time progress, and REST API
 
 ## License
 
