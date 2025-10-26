@@ -41,11 +41,16 @@ DeepSeek-OCR/
 test_output/
 output/
 results/
+*.mmd
+
+# Exclude images except in samples directory
 *.png
 *.jpg
 *.jpeg
 *.pdf
-*.mmd
+!samples/*.png
+!samples/*.jpg
+!samples/*.jpeg
 
 # IDEs
 .vscode/
